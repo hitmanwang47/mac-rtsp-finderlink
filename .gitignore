@@ -1,0 +1,8 @@
+# Generated shortcuts may contain plaintext credentials.
+*.url
+
+# Per-user RTSP credential history; recreated automatically on first run.
+history.csv
+
+# Local build scratch files.
+.build-temp/

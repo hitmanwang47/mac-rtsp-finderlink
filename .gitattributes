@@ -1,0 +1,15 @@
+* text=auto
+
+# GitHub Linguist language classification
+*.cpp linguist-language=C++
+*.h linguist-language=C++
+*.cc linguist-language=C++
+*.cxx linguist-language=C++
+*.hpp linguist-language=C++
+*.hh linguist-language=C++
+*.hxx linguist-language=C++
+*.inl linguist-language=C++
+
+*.exe binary
+*.ico binary
+*.url binary
